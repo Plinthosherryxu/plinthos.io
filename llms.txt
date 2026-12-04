@@ -1,6 +1,6 @@
 # Plinthos
 
-> AI-powered ESG compliance documentation for UK real estate funds and chartered surveyors. Founded by Dr Yishuang (Sherry) Xu, based on analysis of 136 UK REIT sustainability reports scored on a 120-point Disclosure Quality Index.
+> AI-powered ESG compliance documentation for UK real estate funds and chartered surveyors. Founded by Dr Yishuang (Sherry) Xu, based on analysis of UK REIT sustainability reports scored on a 120-point Disclosure Quality Index.
 
 ## Core Pages
 
@@ -8,17 +8,31 @@
 - [Plinthos for Valuers](https://plinthos.io/valuers): RICS 4th Edition-compliant ESG valuation inserts for chartered surveyors — EPC/MEES risk classification, CRREM misalignment year, capex estimates, and KPI dashboards in under 10 minutes.
 - [ESG Playbook](https://plinthos.io/playbook.html): Step-by-step guide to ESG compliance for UK real estate, from regulatory mapping through implementation.
 - [Playbook Guide](https://plinthos.io/playbook/guide.html): Detailed walkthrough of the Plinthos ESG implementation methodology.
-- [White Paper](https://plinthos.io/whitepaper.html): Full research paper — 136 UK REIT sustainability reports analysed on a 120-point framework revealing a 53-point gap between best and worst reporters.
+- [White Paper](https://plinthos.io/whitepaper.html): Full research paper — UK REIT sustainability reports analysed on a 120-point framework revealing a 53-point gap between best and worst reporters.
 - [Plinthos DQI](https://plinthos.io/dqi/): The Plinthos Disclosure Quality Index — a 120-point framework for scoring ESG reporting quality across 10 dimensions.
 - [What Is the Plinthos DQI?](https://plinthos.io/what-is-plinthos-dqi.html): Explainer of the DQI methodology, scoring dimensions, and how it benchmarks UK REITs.
+- [Research](https://plinthos.io/research.html): Academic research underpinning the Plinthos Disclosure Quality Index — census of all UK listed REITs shows sustainability disclosure quality is determined by infrastructure choices, not firm structure.
+
+## Plinthos Institute
+
+- [Plinthos Institute](https://plinthos.io/institute.html): The research and education arm of Plinthos — training, practice notes, and regulatory analysis for real estate professionals.
+- [Weekly Briefings](https://plinthos.io/institute/briefings/): Weekly regulatory and market briefings for UK real estate fund managers and chartered surveyors — ESG policy, compliance, and market analysis.
+- [Energy Independence Bill Briefing](https://plinthos.io/institute/briefings/2026-12-04-energy-independence-bill.html): Analysis of the Energy Independence Bill's implications for UK real estate fund compliance — MEES divergence risk, CRREM pathway disruption, and investment committee scenarios.
+
+## Plinthos Institute Practice Notes & Analysis
+
+- [ESG in Red Book Valuations Practice Note](https://plinthos.io/esg-red-book-practice-note.html): Practice note examining the gap between what RICS Red Book valuation standards require on ESG and what current tools deliver, with a worked example of an AI-assisted ESG valuation insert.
+- [CSRD UK Real Estate 2026](https://plinthos.io/csrd-uk-real-estate-2026.html): Analysis of why UK real estate funds, asset managers, and chartered surveyors cannot ignore CSRD's value chain implications as the EU's revised ESRS and Voluntary Standard enter into force.
+- [FCA ESG Ratings Regime for Real Estate Funds](https://plinthos.io/fca-esg-ratings-real-estate-funds.html): Briefing on PS26/22, the FCA's first regulatory regime for ESG ratings providers, and what it means for real estate funds as both users and subjects of ESG ratings.
 
 ## RICS & Valuation
 
 - [RICS 4th Edition ESG Requirements](https://plinthos.io/rics-4th-edition-esg-requirements.html): What the RICS Valuation Global Standards 4th Edition (effective 30 April 2026) requires for ESG in Red Book valuations — four core requirements and proportionate compliance.
 - [RICS 4th Edition ESG Checklist](https://plinthos.io/rics-4th-edition-esg-checklist.html): Practical checklist for chartered surveyors implementing RICS 4th Edition ESG requirements.
 - [RICS 4th Edition at 100 Days](https://plinthos.io/rics-4th-edition-100-days.html): Assessment of compliance patterns 100 days after the RICS 4th Edition took effect — structured workflows vs manual approaches, bank panel expectations.
-- [ESG Valuation Insert Template](https://plinthos.io/esg-valuation-insert-template.html): What an ESG valuation insert should contain — four modules (EPC/MEES, stranded asset timeline, capex, KPI dashboard) and how AI tools replace separate QS instructions.
+- [ESG Valuation Insert Template](https://plinthos.io/esg-valuation-insert-template.html): A structured ESG valuation insert template for chartered surveyors: what to include, how to produce one efficiently, and how Plinthos automates the process for RICS 4th Edition compliance.
 - [ESG Commentary in Red Book Valuations](https://plinthos.io/esg-commentary-red-book-valuation.html): How to write defensible ESG commentary in Red Book valuation reports.
+- [ESG KPIs for Valuation Reports](https://plinthos.io/esg-kpis-valuation-report.html): The specific ESG KPIs that RICS 4th Edition Appendix A requires in commercial property valuations: energy intensity, GHG emissions, climate risk, and certification status.
 - [ESG Data Sources for Chartered Surveyors](https://plinthos.io/esg-data-sources-chartered-surveyors.html): Where surveyors find ESG data — EPC registers, CRREM pathways, flood risk, and how to assess data quality.
 - [Bank Climate Risk Valuation Data](https://plinthos.io/bank-climate-risk-valuation-data.html): Why UK banks require climate risk data in secured lending valuations — PRA expectations, what to provide, and the demand chain from regulator to valuation.
 
@@ -26,21 +40,29 @@
 
 - [CRREM Misalignment Calculation](https://plinthos.io/crrem-misalignment-calculation.html): How to calculate a building's CRREM misalignment year — the point when its energy/carbon trajectory crosses the 1.5C pathway.
 - [CRREM Excel Tool Retired July 2026](https://plinthos.io/crrem-excel-tool-retired-july-2026.html): What happened after the CRREM Excel tool was permanently retired — alternatives, Licence Partner platforms, and free browser-based tools.
-- [Stranded Asset Risk UK Office](https://plinthos.io/stranded-asset-risk-uk-office.html): How to assess stranded asset risk for UK office buildings without instructing a quantity surveyor.
+- [CRREM Excel Tool Retirement Alternatives](https://plinthos.io/crrem-tool-excel-retirement.html): CRREM is retiring its Excel tool — here are the alternatives for calculating CRREM misalignment years, including free tools and professional platforms.
+- [CRREM Portfolio Misalignment Software](https://plinthos.io/crrem-portfolio-software.html): Software options for calculating CRREM misalignment years across a UK property portfolio — from free single-asset tools to enterprise platforms for fund managers.
+- [EPC vs CRREM Difference](https://plinthos.io/epc-vs-crrem-difference.html): EPC ratings vs CRREM pathway alignment: two different measures of building sustainability, what each tells you, and why valuers and investors need both.
+- [Stranded Asset Meaning for Commercial Property](https://plinthos.io/stranded-asset-meaning-commercial-property.html): When a building becomes unlettable or unsellable due to climate regulation, and how to identify stranding risk in your portfolio.
+- [Stranded Asset Risk UK Office](https://plinthos.io/stranded-asset-risk-uk-office.html): How chartered surveyors can assess stranded asset risk for UK commercial property using CRREM pathway analysis — without instructing a separate quantity surveyor.
+- [UK Commercial Property Stranding Risk](https://plinthos.io/uk-commercial-property-stranding-risk.html): How much of the UK commercial property market faces stranding risk under CRREM pathways and projected MEES thresholds.
 
 ## ESG Reporting & Cost
 
-- [ESG Reporting Cost UK Real Estate](https://plinthos.io/esg-reporting-cost-uk-real-estate.html): ESG reporting costs £15K-£150K/year for UK real estate funds — full breakdown of where the money goes and how AI tools reduce cost by 80-90%.
+- [ESG Reporting Cost UK Real Estate](https://plinthos.io/esg-reporting-cost-uk-real-estate.html): ESG reporting costs for UK real estate funds — full breakdown of where the money goes and how AI tools reduce cost by 80-90%.
 - [AI vs Traditional ESG Consulting](https://plinthos.io/ai-vs-traditional-esg-consulting.html): Decision framework — when to use a consultant (strategy), when to use AI (documentation), and the hybrid model most funds are adopting.
 - [Consultant vs AI ESG Cost](https://plinthos.io/consultant-vs-ai-esg-cost.html): Direct cost comparison between traditional ESG consultancy and AI-powered alternatives for UK real estate.
 - [Cheapest RICS ESG Data](https://plinthos.io/cheapest-rics-esg-data.html): Cost-effective approaches to sourcing ESG data for RICS-compliant valuations.
 - [AI ESG Reporting Tool Real Estate](https://plinthos.io/ai-esg-reporting-tool-real-estate.html): How AI-powered ESG reporting tools work for real estate — capabilities, limitations, and what to look for.
-- [AI ESG Consulting Services UK Real Estate](https://plinthos.io/ai-esg-consulting-services-uk-real-estate.html): AI ESG consulting services for UK real estate cost 80-90% less than traditional advisory — what AI handles, what needs a human, pricing, and how to evaluate providers.
 
 ## Regulation & Compliance
 
-- [MEES 2028 EPC C Commercial Property](https://plinthos.io/mees-2028-epc-c-commercial-property.html): How the projected MEES EPC C threshold by 2028 affects commercial property valuations — enacted vs projected thresholds and financial exposure.
+- [MEES 2031 EPC B Commercial Property](https://plinthos.io/mees-2031-epc-b-commercial-property.html): How the projected MEES EPC B threshold by 2031 affects UK commercial property valuations, what surveyors should document, and the financial exposure.
 - [MEES Compliance Checklist Commercial Landlords](https://plinthos.io/mees-compliance-checklist-commercial-landlords.html): Three-phase MEES compliance checklist — assess, plan, document — with capex benchmarks and sequencing.
+- [Property Value Loss from MEES](https://plinthos.io/property-value-loss-mees.html): Quantifying property value loss from MEES non-compliance: unlettability risk, yield impact, refinancing implications, and what to document in valuations.
+- [Retrofit Cost EPC D to B UK](https://plinthos.io/retrofit-cost-epc-d-to-b-uk.html): UK commercial office retrofit costs from EPC D to EPC B: industry benchmarks, cost per square foot, key variables, and how to use these estimates in RICS valuations.
+- [SFDR Article 8 Real Estate](https://plinthos.io/sfdr-article-8-real-estate.html): SFDR Article 8 requirements for UK real estate funds with EU investor exposure: what it means, what you must disclose, and how it changes ESG reporting obligations.
+- [Sustainability-Linked Loan ESG Requirements](https://plinthos.io/sll-esg-requirements.html): What lenders require for sustainability-linked loans in UK real estate: KPIs, targets, verification, and how ESG reporting quality affects SLL eligibility.
 - [GRESB 2026 Submission Lessons](https://plinthos.io/gresb-2026-submission-lessons.html): Lessons from the GRESB 2026 cycle — what separated improvers from stallers and how to prepare for 2027.
 - [TCFD Reporting Real Estate](https://plinthos.io/tcfd-reporting-real-estate.html): TCFD reporting requirements for UK real estate — governance, strategy, risk management, and metrics/targets.
 - [EU Taxonomy UK Real Estate](https://plinthos.io/eu-taxonomy-uk-real-estate.html): How the EU Taxonomy affects UK real estate funds with European investors or cross-border portfolios.
@@ -53,6 +75,11 @@
 - [Net Zero Pathway Commercial Property](https://plinthos.io/net-zero-pathway-commercial-property.html): How to build a credible net zero pathway for a commercial property portfolio.
 - [Business Case Retrofit UK Commercial](https://plinthos.io/business-case-retrofit-uk-commercial.html): The financial case for retrofitting UK commercial buildings — capex benchmarks, green premium capture, and hold-vs-divest analysis.
 
-## Optional
+## Benchmarking
 
-- [Tools: CRREM Misalignment Engine](https://plinthos.io/tools/misalignment-engine.html): Free browser-based CRREM misalignment calculator.
+- [UK REIT ESG Benchmarking](https://plinthos.io/uk-reit-esg-benchmarking.html): Benchmarking data from UK REIT sustainability reports: the 53-point gap, what top performers do differently, and where the biggest quality shortfalls are.
+- [UK REITs CRREM Analysis](https://plinthos.io/uk-reits-crrem-analysis.html): The current state of CRREM pathway analysis disclosure among UK REITs — based on analysis of sustainability reports and what this means for reporting standards.
+
+## Tools
+
+- [CRREM Misalignment Engine](https://plinthos.io/tools/misalignment-engine.html): Free browser-based CRREM misalignment calculator.
