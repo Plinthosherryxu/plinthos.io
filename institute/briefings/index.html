@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefings | Plinthos Institute</title>
+    <meta name="description" content="Weekly regulatory intelligence briefings from the Plinthos Institute. Evidence-based analysis of ESG regulation, MEES compliance, and sustainability disclosure for UK real estate professionals.">
+    <meta name="keywords" content="ESG briefings, MEES compliance, UK real estate regulation, sustainability disclosure, Plinthos Institute, ESG regulatory analysis">
+    <link rel="canonical" href="https://plinthos.io/institute/briefings/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Briefings | Plinthos Institute">
+    <meta property="og:description" content="Weekly regulatory intelligence briefings for UK real estate fund managers, chartered surveyors, and ESG professionals.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://plinthos.io/institute/briefings/">
+    <meta property="og:site_name" content="Plinthos Institute">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Briefings | Plinthos Institute">
+    <meta name="twitter:description" content="Weekly regulatory intelligence briefings for UK real estate fund managers, chartered surveyors, and ESG professionals.">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Plinthos Institute Briefings",
+        "description": "Weekly regulatory intelligence briefings for UK real estate ESG professionals",
+        "url": "https://plinthos.io/institute/briefings/",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Plinthos Institute",
+            "url": "https://plinthos.io"
+        },
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Plinthos",
+            "url": "https://plinthos.io"
+        }
+    }
+    </script>
+
+    <style>
+        /* ========================================
+           Plinthos Institute Design Tokens
+           ========================================
+           Adapt these to match your existing plinthos.io palette.
+           Current values are a professional, muted palette
+           suitable for institutional/consultancy positioning.
+        */
+        :root {
+            --pi-primary: #1a2332;
+            --pi-primary-light: #2a3a52;
+            --pi-accent: #2563eb;
+            --pi-accent-hover: #1d4ed8;
+            --pi-text: #1f2937;
+            --pi-text-secondary: #6b7280;
+            --pi-text-light: #9ca3af;
+            --pi-bg: #ffffff;
+            --pi-bg-alt: #f8fafc;
+            --pi-bg-card: #ffffff;
+            --pi-border: #e5e7eb;
+            --pi-border-light: #f3f4f6;
+            --pi-success: #059669;
+            --pi-warning: #d97706;
+            --pi-tag-bg: #eff6ff;
+            --pi-tag-text: #1e40af;
+            --pi-max-width: 800px;
+            --pi-max-width-wide: 1100px;
+            --pi-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            --pi-font-heading: 'Georgia', 'Times New Roman', serif;
+        }
+
+        /* Reset */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: var(--pi-font-body);
+            color: var(--pi-text);
+            background: var(--pi-bg);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Navigation */
+        .pi-nav {
+            background: var(--pi-primary);
+            padding: 0 16px;
+        }
+        .pi-nav-inner {
+            max-width: var(--pi-max-width-wide);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+        .pi-nav-brand {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.125rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+        .pi-nav-brand span {
+            font-weight: 300;
+            opacity: 0.7;
+            margin-left: 0.25em;
+        }
+        .pi-nav-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+        .pi-nav-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.15s;
+        }
+        .pi-nav-links a:hover,
+        .pi-nav-links a.active {
+            color: #fff;
+        }
+
+        /* Hero / Page Header */
+        .pi-hero {
+            background: var(--pi-bg-alt);
+            border-bottom: 1px solid var(--pi-border);
+            padding: 48px 16px 40px;
+        }
+        .pi-hero-inner {
+            max-width: var(--pi-max-width);
+            margin: 0 auto;
+        }
+        .pi-hero h1 {
+            font-family: var(--pi-font-heading);
+            font-size: 2rem;
+            font-weight: 400;
+            color: var(--pi-primary);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .pi-hero p {
+            font-size: 1.0625rem;
+            color: var(--pi-text-secondary);
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        /* Main Content */
+        .pi-main {
+            max-width: var(--pi-max-width);
+            margin: 0 auto;
+            padding: 40px 16px 80px;
+        }
+
+        /* Briefing Cards */
+        .pi-briefing-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+        .pi-briefing-card {
+            display: block;
+            padding: 28px 0;
+            border-bottom: 1px solid var(--pi-border-light);
+            text-decoration: none;
+            color: inherit;
+            transition: background 0.15s;
+        }
+        .pi-briefing-card:first-child {
+            padding-top: 0;
+        }
+        .pi-briefing-card:hover {
+            background: var(--pi-bg-alt);
+            margin: 0 -16px;
+            padding-left: 16px;
+            padding-right: 16px;
+            border-radius: 8px;
+        }
+        .pi-briefing-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .pi-briefing-date {
+            font-size: 0.8125rem;
+            color: var(--pi-text-light);
+            font-variant-numeric: tabular-nums;
+        }
+        .pi-briefing-series {
+            font-size: 0.75rem;
+            color: var(--pi-tag-text);
+            background: var(--pi-tag-bg);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .pi-briefing-card h2 {
+            font-family: var(--pi-font-heading);
+            font-size: 1.375rem;
+            font-weight: 400;
+            color: var(--pi-primary);
+            margin-bottom: 8px;
+            line-height: 1.35;
+        }
+        .pi-briefing-card:hover h2 {
+            color: var(--pi-accent);
+        }
+        .pi-briefing-excerpt {
+            font-size: 0.9375rem;
+            color: var(--pi-text-secondary);
+            line-height: 1.6;
+        }
+        .pi-briefing-tags {
+            display: flex;
+            gap: 6px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .pi-tag {
+            font-size: 0.6875rem;
+            color: var(--pi-text-light);
+            border: 1px solid var(--pi-border);
+            padding: 1px 7px;
+            border-radius: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        /* Newsletter Signup */
+        .pi-signup {
+            margin-top: 48px;
+            padding: 32px;
+            background: var(--pi-bg-alt);
+            border: 1px solid var(--pi-border);
+            border-radius: 8px;
+            text-align: center;
+        }
+        .pi-signup h3 {
+            font-family: var(--pi-font-heading);
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: var(--pi-primary);
+            margin-bottom: 8px;
+        }
+        .pi-signup p {
+            font-size: 0.9375rem;
+            color: var(--pi-text-secondary);
+            margin-bottom: 20px;
+        }
+        .pi-signup-form {
+            display: flex;
+            gap: 8px;
+            max-width: 420px;
+            margin: 0 auto;
+        }
+        .pi-signup-form input[type="email"] {
+            flex: 1;
+            padding: 10px 14px;
+            border: 1px solid var(--pi-border);
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.15s;
+        }
+        .pi-signup-form input[type="email"]:focus {
+            border-color: var(--pi-accent);
+        }
+        .pi-signup-form button {
+            padding: 10px 20px;
+            background: var(--pi-accent);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.15s;
+            white-space: nowrap;
+        }
+        .pi-signup-form button:hover {
+            background: var(--pi-accent-hover);
+        }
+
+        /* Footer */
+        .pi-footer {
+            background: var(--pi-primary);
+            color: rgba(255,255,255,0.6);
+            padding: 32px 16px;
+            font-size: 0.8125rem;
+        }
+        .pi-footer-inner {
+            max-width: var(--pi-max-width-wide);
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .pi-footer a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+        }
+        .pi-footer a:hover {
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .pi-hero h1 { font-size: 1.5rem; }
+            .pi-briefing-card h2 { font-size: 1.1875rem; }
+            .pi-signup-form { flex-direction: column; }
+            .pi-nav-links { gap: 16px; }
+            .pi-nav-links a { font-size: 0.8125rem; }
+            .pi-footer-inner { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="pi-nav">
+        <div class="pi-nav-inner">
+            <a href="https://plinthos.io" class="pi-nav-brand">Plinthos<span>Institute</span></a>
+            <ul class="pi-nav-links">
+                <li><a href="https://plinthos.io">Home</a></li>
+                <li><a href="https://plinthos.io/institute/">Institute</a></li>
+                <li><a href="https://plinthos.io/institute/briefings/" class="active">Briefings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pi-hero">
+        <div class="pi-hero-inner">
+            <h1>Weekly Briefings</h1>
+            <p>Regulatory intelligence for UK real estate fund managers, chartered surveyors, and ESG professionals. Published every Friday.</p>
+        </div>
+    </header>
+
+    <!-- Briefing List -->
+    <main class="pi-main">
+        <div class="pi-briefing-list">
+
+            <!-- === LATEST BRIEFING === -->
+            <a href="2026-12-04-energy-independence-bill.html" class="pi-briefing-card">
+                <div class="pi-briefing-meta">
+                    <span class="pi-briefing-date">4 December 2026</span>
+                    <span class="pi-briefing-series">Regulatory Impact Analysis</span>
+                </div>
+                <h2>The Energy Independence Bill and MEES Reform: Implications for UK Real Estate Fund Compliance</h2>
+                <p class="pi-briefing-excerpt">The Energy Independence Bill passed its Commons Second Reading on 3 December 2026 by 250 votes to 84. The Bill carries enforcement powers for the MEES regime, including a sixfold increase in maximum civil penalties and the statutory basis for EPC B by 2031.</p>
+                <div class="pi-briefing-tags">
+                    <span class="pi-tag">MEES</span>
+                    <span class="pi-tag">Energy Independence Bill</span>
+                    <span class="pi-tag">EPC</span>
+                    <span class="pi-tag">Fund Compliance</span>
+                </div>
+            </a>
+
+            <!--
+            === TEMPLATE: Copy this block for each new briefing ===
+            <a href="YYYY-MM-DD-slug.html" class="pi-briefing-card">
+                <div class="pi-briefing-meta">
+                    <span class="pi-briefing-date">DD Month YYYY</span>
+                    <span class="pi-briefing-series">Series Name</span>
+                </div>
+                <h2>Briefing Title</h2>
+                <p class="pi-briefing-excerpt">One to two sentence summary of the briefing.</p>
+                <div class="pi-briefing-tags">
+                    <span class="pi-tag">Tag 1</span>
+                    <span class="pi-tag">Tag 2</span>
+                </div>
+            </a>
+            === END TEMPLATE ===
+            -->
+
+        </div>
+
+        <!-- Newsletter Signup -->
+        <div class="pi-signup">
+            <h3>Get the weekly briefing in your inbox</h3>
+            <p>Join fund managers and chartered surveyors who receive our regulatory analysis every Friday.</p>
+            <form class="pi-signup-form" action="#" method="POST">
+                <input type="email" placeholder="your@email.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="pi-footer">
+        <div class="pi-footer-inner">
+            <span>&copy; 2026 Plinthos Technologies Ltd. All rights reserved.</span>
+            <span><a href="https://plinthos.io">plinthos.io</a></span>
+        </div>
+    </footer>
+
+</body>
+</html>
