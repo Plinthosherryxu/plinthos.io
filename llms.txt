@@ -18,6 +18,7 @@
 - [Plinthos Institute](https://plinthos.io/institute.html): The research and education arm of Plinthos — training, practice notes, and regulatory analysis for real estate professionals.
 - [Weekly Briefings](https://plinthos.io/institute/briefings/): Weekly regulatory and market briefings for UK real estate fund managers and chartered surveyors — ESG policy, compliance, and market analysis.
 - [Energy Independence Bill Briefing](https://plinthos.io/institute/briefings/2026-12-04-energy-independence-bill.html): Analysis of the Energy Independence Bill's implications for UK real estate fund compliance — MEES divergence risk, CRREM pathway disruption, and investment committee scenarios.
+- [Manufacturing Green Tech Lessons](https://plinthos.io/institute/briefings/2026-12-09-manufacturing-green-tech-lessons.html): Cross-sector analysis of what real estate can learn from manufacturing about adopting green technology, based on the Innovate UK Energy Efficiency Playbook.
 
 ## Plinthos Institute Practice Notes & Analysis
 

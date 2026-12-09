@@ -158,13 +158,19 @@
   <!-- Institute Briefings -->
   <url>
     <loc>https://plinthos.io/institute/briefings/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://plinthos.io/institute/briefings/2026-12-04-energy-independence-bill.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://plinthos.io/institute/briefings/2026-12-09-manufacturing-green-tech-lessons.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
